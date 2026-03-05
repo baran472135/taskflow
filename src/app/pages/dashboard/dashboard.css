@@ -1,0 +1,41 @@
+.wrapper{
+max-width:1200px;
+margin:auto;
+padding:30px;
+}
+
+.page-title{
+font-size:32px;
+font-weight:800;
+color:white;
+margin-bottom:5px;
+}
+
+.page-subtitle{
+color:rgba(255,255,255,0.7);
+margin-bottom:30px;
+}
+
+.grid{
+display:grid;
+gap:20px;
+}
+
+.grid-2{
+grid-template-columns:1fr 1fr;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+border-radius:16px;
+padding:20px;
+border:1px solid rgba(255,255,255,0.12);
+backdrop-filter:blur(8px);
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.section-title{
+color:white;
+font-weight:700;
+margin-bottom:15px;
+}

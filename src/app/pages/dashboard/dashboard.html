@@ -1,0 +1,38 @@
+<div class="wrapper">
+
+<h1 class="page-title">Dashboard</h1>
+<p class="page-subtitle">Alışkanlık ve odak takibi</p>
+
+<div class="grid grid-2">
+
+<div class="card">
+<h3 class="section-title">Genel İstatistik</h3>
+<app-stats [habits]="habits"></app-stats>
+</div>
+
+<div class="card">
+<h3 class="section-title">Alışkanlıklar</h3>
+
+<app-habit-list
+(habitsChange)="onHabitsChange($event)">
+</app-habit-list>
+
+</div>
+
+</div>
+
+<div class="grid grid-2">
+
+<div class="card">
+<h3 class="section-title">Pomodoro</h3>
+<app-pomodoro></app-pomodoro>
+</div>
+
+<div class="card">
+<h3 class="section-title">Takvim</h3>
+<app-calendar-quote></app-calendar-quote>
+</div>
+
+</div>
+
+</div>

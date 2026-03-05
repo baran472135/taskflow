@@ -1,0 +1,70 @@
+.habit-input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.habit-input-row input {
+  flex: 1;
+  background: #ffffff;
+  color: #1e293b;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-weight: 500;
+}
+
+.habit-input-row input::placeholder {
+  color: #64748b;
+}
+
+.habit-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  padding: 12px 15px;
+  border-radius: 14px;
+  margin-bottom: 10px;
+  transition: 0.2s ease;
+}
+
+.habit-item:hover {
+  transform: translateX(4px);
+}
+
+.habit-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.habit-left span {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.habit-left span.completed {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.habit-left input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #3b82f6;
+}
+
+.clean-btn {
+  background: linear-gradient(90deg, #3b82f6, #22c55e);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clean-btn:hover {
+  opacity: 0.9;
+}

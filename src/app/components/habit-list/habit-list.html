@@ -1,0 +1,43 @@
+<div class="habit-container">
+  <div class="habit-header">
+    <h3>Alışkanlıklar</h3>
+
+    <button class="clean-btn" type="button" (click)="clearCompleted()">
+      Tamamlananları temizle
+    </button>
+  </div>
+
+  <div class="habit-input-row">
+    <input
+      class="habit-input"
+      type="text"
+      [(ngModel)]="newHabit"
+      placeholder="Yeni alışkanlık"
+      (keyup.enter)="addHabit()"
+    />
+
+    <button class="btn-primary" type="button" (click)="addHabit()">Ekle</button>
+  </div>
+
+  <div
+    class="habit-item"
+    *ngFor="let habit of habits"
+  >
+    <div class="habit-left">
+      <input
+        class="habit-check"
+        type="checkbox"
+        [checked]="habit.done"
+        (change)="toggleDone(habit)"
+      />
+
+      <span class="habit-title" [class.completed]="habit.done">
+        {{ habit.title }}
+      </span>
+    </div>
+
+    <button class="btn-danger" type="button" (click)="deleteHabit(habit)">
+      Sil
+    </button>
+  </div>
+</div>

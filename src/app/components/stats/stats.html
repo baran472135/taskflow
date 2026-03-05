@@ -1,0 +1,22 @@
+<div class="stats-grid">
+
+  <div class="stat-box">
+    <div class="stat-title">Toplam</div>
+    <div class="stat-value">{{ total }}</div>
+  </div>
+
+  <div class="stat-box">
+    <div class="stat-title">Tamamlanan</div>
+    <div class="stat-value">{{ completedCount }}</div>
+  </div>
+
+  <div class="stat-box">
+    <div class="stat-title">Yüzde</div>
+    <div class="stat-value">{{ percent }}%</div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" [style.width.%]="percent"></div>
+    </div>
+  </div>
+
+</div>

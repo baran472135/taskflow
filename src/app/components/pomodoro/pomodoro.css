@@ -1,0 +1,133 @@
+.pomo-card {
+  background: rgba(10, 18, 40, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(10px);
+  max-width: 520px;
+}
+
+.pomo-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pomo-title {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.pomo-badge {
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pomo-time {
+  margin-top: 14px;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 62px;
+  line-height: 1;
+  text-shadow: 0 10px 28px rgba(0,0,0,0.35);
+}
+
+/* Hareket hissi için: animasyonlu progress */
+.pomo-progress {
+  margin-top: 14px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.10);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.pomo-progress-bar {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #25c2ff, #2dd4bf, #22c55e);
+  transition: width 0.45s ease;
+  box-shadow: 0 10px 18px rgba(34,197,94,0.15);
+}
+
+/* Çalışırken kart hafif nefes alsın (göze “hareket” gelsin) */
+.pomo-card.running {
+  animation: breathe 1.6s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-2px); }
+  100% { transform: translateY(0); }
+}
+
+.pomo-actions {
+  margin-top: 14px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .12s ease, opacity .12s ease, background .12s ease;
+}
+
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.btn-primary {
+  color: #0b1226;
+  background: linear-gradient(135deg, #2dd4bf, #60a5fa);
+}
+
+.btn-secondary {
+  color: #0b1226;
+  background: linear-gradient(135deg, #60a5fa, #a78bfa);
+}
+
+.btn-ghost {
+  color: rgba(255,255,255,0.92);
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.pomo-presets {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  color: rgba(255,255,255,0.92);
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .12s ease, background .12s ease;
+}
+
+.chip:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+.chip:active {
+  transform: translateY(1px);
+}
